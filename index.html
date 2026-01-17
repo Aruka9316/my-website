@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>URA KATSUMA PORTFOLIO</title>
+    <!-- Google Fonts 読み込み -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped&family=Inria+Sans&family=JetBrains+Mono&family=Jomhuria&family=K2D:wght@200;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS 読み込み -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- 背景固定レイヤー -->
+    <div class="background-layer">
+        <div class="bg-color"></div>
+        <div class="dot-pattern"></div>
+    </div>
+
+    <!-- 左上背景装飾 (CSSで斜線3本を表現) -->
+    <div class="stripe-decoration"></div>
+
+    <!-- === ナビゲーションオーバーレイ (ハンバーガーメニュー展開時) === -->
+    <div class="nav-overlay" id="navOverlay">
+        <nav class="overlay-menu">
+            <a href="#profile" class="overlay-link">Profile</a>
+            <a href="#works" class="overlay-link">Works</a>
+            <a href="#skill" class="overlay-link">Skills</a>
+            <a href="#note" class="overlay-link">Note</a>
+        </nav>
+    </div>
+
+    <!-- コンテンツ全体 -->
+    <div class="container">
+
+        <!-- === TOP / HERO SECTION === -->
+        <header class="section top-section" id="top">
+
+            <!-- ハンバーガーメニュー (常時表示・固定) -->
+            <button class="hamburger-menu" aria-label="Menu">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </button>
+
+            <div class="top-content">
+                <!-- ■ 左側エリア: ロゴ・ナビ・タイトルテキスト -->
+                <div class="top-info">
+                    <!-- ロゴ -->
+                    <div class="top-logo-area">
+                        <img class="logo-vector" src="img/vector-4.svg" alt="Logo" />
+                    </div>
+
+                    <!-- PC用ナビゲーション -->
+                    <nav class="pc-nav">
+                        <a href="#profile" class="nav-item">profile</a>
+                        <a href="#works" class="nav-item">works</a>
+                        <a href="#skill" class="nav-item">skills</a>
+                        <div class="nav-icon">
+                            <img src="img/vector-3.svg" alt="mail">
+                            <img src="img/image.svg" alt="arrow">
+                        </div>
+                    </nav>
+
+                    <!-- メインタイトル -->
+                    <h1 class="main-title">URA<br />KATSUMA<br />PORTFOLIO</h1>
+                    <p class="sub-text">
+                        Kurashiki University of Science and the Arts<br />
+                        Engineer / Designer / Creator
+                    </p>
+                </div>
+
+                <!-- ■ 右側エリア: メインビジュアル -->
+                <div class="top-main-visual">
+                    <img class="top-deco" src="img/top-deco.png" alt="" />
+                    <div class="thumbnail-group">
+                        <img src="img/top-thumbnail-photo.png" alt="Main Visual" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- スクロール指示 -->
+            <div class="scroll-indicator">
+                <div class="scroll-box"></div>
+                <span>scroll</span>
+            </div>
+        </header>
+
+        <!-- === PROFILE SECTION === -->
+        <section class="section profile-section" id="profile">
+            <h2 class="section-title">Profile</h2>
+            <div class="profile-content">
+                <div class="profile-inner">
+                    <div class="profile-image">
+                        <img src="img/urakun-touka-1.png" alt="Aru_ka" />
+                    </div>
+                    <div class="profile-text-box">
+                        <h3 class="profile-name">Aru_ka // engineer</h3>
+                        <div class="profile-desc">
+                            <p>イラストとプログラミングを研究。</p>
+                            <p>Webサイトの構築や学習アプリといった</p>
+                            <p>サービス開発を主に行っている。</p>
+                            <br>
+                            <p>誕生日：5月3日</p>
+                            <p>座右の銘：強者であれ。</p>
+                            <p class="code-bracket">];</p>
+                        </div>
+                        <!-- MORE Button -->
+                        <a href="#" class="btn-more">
+                            <div class="btn-rect-bg"></div>
+                            <span class="btn-text">more</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- プロフィール装飾線 -->
+            <div class="profile-deco-bottom">
+                <div class="line"></div>
+                <div class="deco-shape"></div>
+            </div>
+        </section>
+
+        <!-- === WORKS: iOS Apps === -->
+        <section class="section works-ios" id="works">
+            <h2 class="section-title">Works_iOS Apps</h2>
+            <div class="works-list-vertical">
+                <a href="#" class="work-banner">
+                    <img src="img/careeleap-banner-home.png" alt="CareeLeap" />
+                </a>
+                <a href="#" class="work-banner">
+                    <img src="img/nexusarc-banner-home.png" alt="NexusARC" />
+                </a>
+            </div>
+        </section>
+
+        <!-- === WORKS: Web Apps === -->
+        <section class="section works-web">
+            <h2 class="section-title">Works_Web Apps</h2>
+            <div class="works-grid">
+                <div class="work-card">
+                    <div class="work-thumb">
+                        <img src="img/web-apps-daigaku-photo.png" alt="Web App" />
+                    </div>
+                    <div class="work-caption">
+                        <p class="univ-name">倉敷芸術科学大学</p>
+                        <p class="project-name">卒業・修了制作展HP</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-thumb">
+                        <img src="img/4.png" alt="Web App" />
+                    </div>
+                    <div class="work-caption">
+                        <p class="univ-name">倉敷芸術科学大学</p>
+                        <p class="project-name">卒業・修了制作展HP</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === ILLUSTRATION === -->
+        <section class="section illustration-section" id="illustration">
+            <h2 class="section-title">Illustration</h2>
+            <div class="illustration-gallery">
+                <div class="illus-deco-dot"></div>
+
+                <div class="illus-item">
+                    <img src="img/illustration-3-photo.png" alt="Illustration" />
+                    <div class="illus-info">
+                        <p class="tool">clip studio paint</p>
+                        <p class="time">制作時間/4時間</p>
+                    </div>
+                </div>
+                <div class="illus-item">
+                    <img src="img/illustration-2-photo.png" alt="Illustration" />
+                    <div class="illus-info">
+                        <p class="tool">clip studio paint</p>
+                        <p class="time">制作時間/4時間</p>
+                    </div>
+                </div>
+                <div class="illus-item">
+                    <img src="img/illustration-1-photo.png" alt="Illustration" />
+                    <div class="illus-info">
+                        <p class="tool">clip studio paint</p>
+                        <p class="time">制作時間/4時間</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SKILL === -->
+        <section class="section skill-section" id="skill">
+            <h2 class="section-title">Skill</h2>
+            <div class="skill-container">
+                <!-- 背景の斜め線 -->
+                <div class="skill-bg-deco">
+                    <div class="bar orange"></div>
+                    <div class="bar green"></div>
+                </div>
+
+                <ul class="skill-list">
+                    <li>バックエンド: Python</li>
+                    <li>フロントエンド: JavaScript、TypeScript</li>
+                    <li>iOS: Swift</li>
+                    <li>DB: Firebase</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- === NOTE === -->
+        <section class="section note-section" id="note">
+            <h2 class="section-title">Note</h2>
+            <div class="note-content">
+                <div class="note-header">
+                    <h3>記事一覧</h3>
+                    <div class="note-deco-line"></div>
+                </div>
+
+                <div class="note-articles">
+                    <article class="note-item">
+                        <div class="note-thumb-wrap">
+                            <img src="img/rectangle-large-type-2-f49fa5f1078de8c4f11970249c9f6b90-3.png" alt="">
+                        </div>
+                        <div class="note-text">
+                            <time>2025年11月8日</time>
+                            <h4>【資料作成時間が1/10に】パワポはもう古い？</h4>
+                        </div>
+                    </article>
+                    <article class="note-item">
+                        <div class="note-thumb-wrap">
+                            <img src="img/rectangle-large-type-2-a71e511f1ea15747e125cb30095ffa9c-3.png" alt="">
+                        </div>
+                        <div class="note-text">
+                            <time>2025年10月25日</time>
+                            <h4>AIツールを活用したデザイン制作の効率化</h4>
+                        </div>
+                    </article>
+                    <article class="note-item">
+                        <div class="note-thumb-wrap">
+                            <img src="img/rectangle-large-type-2-ae4a8ce15505f208c45bcaf0cf3c1ead-3.png" alt="">
+                        </div>
+                        <div class="note-text">
+                            <time>2025年10月10日</time>
+                            <h4>エンジニアとしてのキャリア戦略について</h4>
+                        </div>
+                    </article>
+                </div>
+
+                <a href="#" class="note-btn">
+                    <img src="img/note-button.png" alt="Read Note" />
+                </a>
+            </div>
+        </section>
+
+        <!-- === FOOTER === -->
+        <footer class="footer">
+            <div class="sns-area">
+                <img class="sns-logos" src="img/SNS-logo.png" alt="SNS Links">
+            </div>
+            <p class="copyright">2025 Aru_ka. ALL RIGHTS RESERVED.//SYSTEM STATUS:ONLINE</p>
+        </footer>
+
+    </div>
+
+    <!-- JS 読み込み -->
+    <script src="script.js"></script>
+</body>
+
+</html>
